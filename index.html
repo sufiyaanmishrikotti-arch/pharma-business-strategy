@@ -1,53 +1,65 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pharmaceutical Project Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f7fb;
-            text-align: center;
-            padding: 40px 20px;
-        }
-        h1 { color: #17365d; }
-        .project {
-            background: white;
-            padding: 22px;
-            margin: 18px auto;
-            max-width: 500px;
-            border-radius: 10px;
-        }
-        a {
-            display: inline-block;
-            background: #17365d;
-            color: white;
-            padding: 12px 22px;
-            text-decoration: none;
-            border-radius: 6px;
-        }
-    </style>
+    <title>Scribbly Notes</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Pharmaceutical Analytics Portfolio</h1>
-    <p>Welcome to my pharmaceutical management and analytics projects.</p>
+    <div class="container">
 
-    <div class="project">
-        <h2>Pharmaceutical Business Strategy</h2>
-        <a href="Pharmaceutical_Business_Strategy.html">View Project</a>
+        <h1>✍️ Scribbly Notes</h1>
+        <p class="subtitle">Turn your typed notes into handwritten-style pages!</p>
+
+        <div class="editor">
+            <h2>Write Your Notes</h2>
+
+            <input type="text" id="noteTitle"
+                placeholder="Enter your notes title">
+
+            <textarea id="noteContent"
+                placeholder="Type your notes here..."></textarea>
+                <p id="wordCount">Word Count: 0</p>
+
+            <label for="fontStyle">Handwriting Style</label>
+            <select id="fontStyle">
+                <option value="cursive">Cursive</option>
+                <option value="serif">Classic</option>
+                <option value="comic">Playful</option>
+            </select>
+
+            <label for="paperStyle">Paper Style</label>
+            <select id="paperStyle">
+                <option value="lined">Lined Paper</option>
+                <option value="plain">Plain Paper</option>
+                <option value="grid">Grid Paper</option>
+            </select>
+
+            <label for="textColor">Text Color</label>
+            <input type="color" id="textColor" value="#234b86">
+
+            <button onclick="generateNotes()">Generate Notes</button>
+            <button onclick="clearNotes()">Clear</button>
+            <button onclick="saveNotes()">Save Notes</button>
+            <button onclick="downloadNotes()">Download TXT</button>
+            <button onclick="loadNotes()">Load Notes</button>
+            <button onclick="window.print()">Download / Print PDF</button>
+        </div>
+
+        <div class="preview">
+            <h2>Notebook Preview</h2>
+
+            <div id="notebook" class="paper lined">
+                <h2 id="previewTitle">Your Notes Title</h2>
+                <p id="previewContent">Your handwritten notes will appear here.</p>
+            </div>
+        </div>
+
     </div>
 
-    <div class="project">
-        <h2>Pharmaceutical Market Research</h2>
-        <a href="Pharmaceutical_Market_Research.html">View Project</a>
-    </div>
-
-    <div class="project">
-        <h2>Pharmaceutical Product Portfolio</h2>
-        <a href="Pharmaceutical_Product_Portfolio.html">View Project</a>
-    </div>
-
+    <script src="script.js"></script>
 </body>
 </html>
