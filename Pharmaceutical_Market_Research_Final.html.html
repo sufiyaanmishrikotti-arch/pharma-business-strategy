@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmaceutical Market Research Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #123456;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .welcome {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px #00000015;
+        }
+
+        .card h3 {
+            color: #123456;
+        }
+
+        .section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        button, select {
+            padding: 10px;
+            margin: 8px 5px 8px 0;
+            border: 1px solid #94a3b8;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button {
+            background: #123456;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #123456;
+            color: white;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pharmaceutical Market Research Dashboard</h1>
+        <p>Market Intelligence | Industry Trends | Business Research</p>
+    </header>
+
+    <div class="container">
+
+        <div class="welcome">
+            <h2>Welcome to Market Research Dashboard</h2>
+            <p>
+                This dashboard demonstrates pharmaceutical market research,
+                industry trends, customer needs and market opportunities.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Market Growth</h3>
+                <h2>12%</h2>
+                <p>Illustrative annual growth</p>
+            </div>
+
+            <div class="card">
+                <h3>Market Segments</h3>
+                <h2>4</h2>
+                <p>Segments for study</p>
+            </div>
+
+            <div class="card">
+                <h3>Research Areas</h3>
+                <h2>5</h2>
+                <p>Key research topics</p>
+            </div>
+
+            <div class="card">
+                <h3>Market Focus</h3>
+                <h2>India</h2>
+                <p>Illustrative study market</p>
+            </div>
+
+        </div>
+
+        <div class="section">
+            <h2>Market Research Overview</h2>
+            <p>Explore the major areas of pharmaceutical market research.</p>
+        </div>
+<div class="section">
+
+    <h2>Pharmaceutical Market Segments</h2>
+    <p>Explore important segments of the pharmaceutical industry.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Generic Medicines</h3>
+            <p>Affordable medicines containing established active ingredients.</p>
+        </div>
+
+        <div class="card">
+            <h3>Branded Medicines</h3>
+            <p>Medicines marketed under specific brand names.</p>
+        </div>
+
+        <div class="card">
+            <h3>Specialty Medicines</h3>
+            <p>Products developed for complex or specialized health conditions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Over-the-Counter Medicines</h3>
+            <p>Medicines available without a prescription, subject to applicable regulations.</p>
+        </div>
+
+    </div>
+
+</div>
+    </div>
+<div class="section">
+
+    <h2>Pharmaceutical Market Trends</h2>
+    <p>Important trends influencing the pharmaceutical industry.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Digital Healthcare</h3>
+            <p>Growing use of digital technologies in healthcare services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Biotechnology</h3>
+            <p>Increasing research in biological medicines and advanced therapies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Generic Medicines</h3>
+            <p>Increasing focus on affordable and accessible medicines.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pharmacovigilance</h3>
+            <p>Greater focus on monitoring medicine safety.</p>
+        </div>
+
+    </div>
+
+</div>
+<div class="section">
+
+    <h2>Pharmaceutical Customer Analysis</h2>
+    <p>Understanding customer needs helps companies improve their products and services.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Patients</h3>
+            <p>Focus on medicine availability, affordability and patient safety.</p>
+        </div>
+
+        <div class="card">
+            <h3>Doctors</h3>
+            <p>Focus on medicine quality, clinical evidence and treatment needs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Hospitals</h3>
+            <p>Focus on medicine supply, quality and procurement requirements.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pharmacies</h3>
+            <p>Focus on product availability, pricing and inventory management.</p>
+        </div>
+
+    </div>
+
+</div>
+<div class="section">
+
+    <h2>Market Research Survey</h2>
+    <p>Select your preferred pharmaceutical market segment.</p>
+
+    <label for="segment">Choose a market segment:</label>
+
+    <select id="segment">
+        <option value="">Select Segment</option>
+        <option value="Generic Medicines">Generic Medicines</option>
+        <option value="Branded Medicines">Branded Medicines</option>
+        <option value="Specialty Medicines">Specialty Medicines</option>
+        <option value="OTC Medicines">OTC Medicines</option>
+    </select>
+
+    <br>
+
+    <label for="priority">What is your main priority?</label>
+
+    <select id="priority">
+        <option value="">Select Priority</option>
+        <option value="Affordable Pricing">Affordable Pricing</option>
+        <option value="Product Quality">Product Quality</option>
+        <option value="Availability">Medicine Availability</option>
+        <option value="Innovation">Innovation</option>
+    </select>
+
+    <br>
+
+    <button onclick="showSurvey()">Submit Survey</button>
+
+    <h3 id="surveyResult"></h3>
+
+</div>
+<div class="section">
+
+    <h2>Market Research Feedback</h2>
+
+    <p>Rate the importance of pharmaceutical product quality.</p>
+
+    <select id="qualityRating">
+        <option value="">Select Rating</option>
+        <option value="Very Important">Very Important</option>
+        <option value="Important">Important</option>
+        <option value="Moderately Important">Moderately Important</option>
+    </select>
+
+    <p>Which area needs more research?</p>
+
+    <select id="researchArea">
+        <option value="">Select Research Area</option>
+        <option value="Pricing">Medicine Pricing</option>
+        <option value="Safety">Medicine Safety</option>
+        <option value="Innovation">Product Innovation</option>
+        <option value="Availability">Medicine Availability</option>
+    </select>
+
+    <br>
+
+    <button onclick="submitFeedback()">Submit Feedback</button>
+
+    <h3 id="feedbackResult"></h3>
+
+</div>
+<div class="section">
+
+    <h2>Market Research Data Analysis</h2>
+    <p>Compare illustrative market interest across pharmaceutical segments.</p>
+
+    <label for="marketSelect">Select Market Segment:</label>
+
+    <select id="marketSelect">
+        <option value="generic">Generic Medicines</option>
+        <option value="branded">Branded Medicines</option>
+        <option value="specialty">Specialty Medicines</option>
+        <option value="otc">OTC Medicines</option>
+    </select>
+
+    <button onclick="analyseMarket()">Analyse Market</button>
+
+    <h3 id="marketResult">Select a segment to view the sample analysis.</h3>
+
+</div>
+<div class="section">
+
+    <h2>Market Research Project Conclusion</h2>
+
+    <p>
+        Pharmaceutical market research helps companies understand
+        industry trends, customer requirements and market opportunities.
+    </p>
+
+    <p>
+        This dashboard demonstrates market segments, research methods,
+        industry trends, customer analysis and interactive survey features.
+    </p>
+
+    <p>
+        Effective market research supports better business planning,
+        product development and management decisions.
+    </p>
+
+    <p><strong>Project Purpose:</strong> Educational demonstration using illustrative data.</p>
+
+</div>
+    <footer>
+        Pharmaceutical Market Research Project<br>
+        Educational Demonstration | Illustrative Data
+    </footer>
+<script>
+function showSurvey() {
+
+    let segment = document.getElementById("segment").value;
+    let priority = document.getElementById("priority").value;
+
+    if (segment === "" || priority === "") {
+        document.getElementById("surveyResult").innerHTML =
+        "Please select both options.";
+        return;
+    }
+
+    document.getElementById("surveyResult").innerHTML =
+    "Selected Segment: " + segment +
+    "<br>Main Priority: " + priority;
+
+}
+</script>
+<script>
+function analyseMarket() {
+
+    let segment = document.getElementById("marketSelect").value;
+
+    let data = {
+        generic: "Generic Medicines: Illustrative market interest – 40%.",
+        branded: "Branded Medicines: Illustrative market interest – 25%.",
+        specialty: "Specialty Medicines: Illustrative market interest – 20%.",
+        otc: "OTC Medicines: Illustrative market interest – 15%."
+    };
+
+    document.getElementById("marketResult").innerHTML = data[segment];
+}
+</script>
+<script>
+function submitFeedback() {
+
+    let rating = document.getElementById("qualityRating").value;
+    let area = document.getElementById("researchArea").value;
+
+    if (rating === "" || area === "") {
+        document.getElementById("feedbackResult").innerHTML =
+        "Please complete both selections.";
+        return;
+    }
+
+    document.getElementById("feedbackResult").innerHTML =
+    "Feedback recorded for this demonstration.<br>" +
+    "Quality Rating: " + rating +
+    "<br>Research Area: " + area;
+}
+</script>
+</body>
+</html>

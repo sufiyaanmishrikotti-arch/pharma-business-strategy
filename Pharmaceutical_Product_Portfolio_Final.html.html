@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pharmaceutical Product Portfolio Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.welcome, .section, .card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px #00000015;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card h3 {
+    color: #123456;
+}
+
+button, select {
+    padding: 10px;
+    margin: 8px 5px 8px 0;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button {
+    background: #123456;
+    color: white;
+}
+
+footer {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Pharmaceutical Product Portfolio Dashboard</h1>
+    <p>Product Management | Portfolio Analysis | Business Strategy</p>
+</header>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Welcome to Product Portfolio Dashboard</h2>
+        <p>
+            This dashboard demonstrates how pharmaceutical companies
+            manage and analyse their product portfolios.
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Products</h3>
+            <h2>120</h2>
+            <p>Illustrative portfolio data</p>
+        </div>
+
+        <div class="card">
+            <h3>Product Categories</h3>
+            <h2>5</h2>
+            <p>Categories for study</p>
+        </div>
+
+        <div class="card">
+            <h3>Research Products</h3>
+            <h2>15</h2>
+            <p>Illustrative pipeline products</p>
+        </div>
+
+        <div class="card">
+            <h3>Market Focus</h3>
+            <h2>India</h2>
+            <p>Illustrative study market</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Product Portfolio Overview</h2>
+        <p>
+            Explore pharmaceutical products, therapeutic categories
+            and portfolio management strategies.
+        </p>
+    </div>
+
+</div>
+<div class="container">
+
+    <div class="section">
+
+        <h2>Pharmaceutical Product Categories</h2>
+        <p>Explore different categories of pharmaceutical products.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>1. Tablets</h3>
+                <p>Solid dosage forms designed for oral administration.</p>
+            </div>
+
+            <div class="card">
+                <h3>2. Capsules</h3>
+                <p>Medicines enclosed in hard or soft capsule shells.</p>
+            </div>
+
+            <div class="card">
+                <h3>3. Syrups</h3>
+                <p>Liquid oral pharmaceutical preparations.</p>
+            </div>
+
+            <div class="card">
+                <h3>4. Injections</h3>
+                <p>Sterile pharmaceutical preparations for parenteral use.</p>
+            </div>
+
+            <div class="card">
+                <h3>5. Topical Products</h3>
+                <p>Products applied to the skin or other external body surfaces.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="container">
+
+    <div class="section">
+
+        <h2>Therapeutic Area Analysis</h2>
+        <p>Explore major therapeutic areas in the pharmaceutical industry.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Cardiology</h3>
+                <p>Medicines used for cardiovascular conditions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Diabetology</h3>
+                <p>Medicines used in the management of diabetes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Neurology</h3>
+                <p>Medicines used for neurological conditions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Oncology</h3>
+                <p>Medicines used in cancer treatment.</p>
+            </div>
+
+            <div class="card">
+                <h3>Gastroenterology</h3>
+                <p>Medicines used for digestive system conditions.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="container">
+
+    <div class="section">
+
+        <h2>Product Life Cycle Analysis</h2>
+        <p>Understand the four stages of a pharmaceutical product's life cycle.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>1. Introduction</h3>
+                <p>The product is launched in the market and awareness is developed.</p>
+            </div>
+
+            <div class="card">
+                <h3>2. Growth</h3>
+                <p>Product demand and market acceptance increase.</p>
+            </div>
+
+            <div class="card">
+                <h3>3. Maturity</h3>
+                <p>Sales become more stable and competition may increase.</p>
+            </div>
+
+            <div class="card">
+                <h3>4. Decline</h3>
+                <p>Demand may decrease due to competition or changing market needs.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Product Portfolio Filter</h2>
+        <p>Select a product category to view its sample products.</p>
+
+        <select id="productCategory">
+            <option value="all">All Categories</option>
+            <option value="tablets">Tablets</option>
+            <option value="capsules">Capsules</option>
+            <option value="syrups">Syrups</option>
+            <option value="injections">Injections</option>
+        </select>
+
+        <button onclick="filterProducts()">Filter Products</button>
+
+        <p id="filterResult">Select a category and click Filter Products.</p>
+    </div>
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Product Search</h2>
+        <p>Search for a pharmaceutical product.</p>
+
+        <input type="text" id="productSearch"
+               placeholder="Enter product name">
+
+        <button onclick="searchProduct()">Search</button>
+
+        <p id="searchResult">Enter a product name and click Search.</p>
+    </div>
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Product Strategy Selector</h2>
+        <p>Select a strategy to view its recommendation.</p>
+
+        <select id="productStrategy">
+            <option value="">Choose a strategy</option>
+            <option value="innovation">Product Innovation</option>
+            <option value="market">Market Expansion</option>
+            <option value="quality">Quality Improvement</option>
+            <option value="cost">Cost Optimization</option>
+        </select>
+
+        <button onclick="showStrategy()">View Recommendation</button>
+
+        <p id="strategyResult">Your recommendation will appear here.</p>
+    </div>
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Product Lifecycle Selector</h2>
+        <p>Select a product lifecycle stage.</p>
+
+        <select id="lifecycleStage">
+            <option value="">Choose a stage</option>
+            <option value="introduction">Introduction</option>
+            <option value="growth">Growth</option>
+            <option value="maturity">Maturity</option>
+            <option value="decline">Decline</option>
+        </select>
+
+        <button onclick="showLifecycle()">View Stage</button>
+
+        <p id="lifecycleResult">Your lifecycle analysis will appear here.</p>
+    </div>
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Portfolio Recommendation Tool</h2>
+        <p>Select a business priority to receive a recommendation.</p>
+
+        <select id="businessPriority">
+            <option value="">Choose a priority</option>
+            <option value="growth">Increase Growth</option>
+            <option value="quality">Improve Quality</option>
+            <option value="research">Increase Research</option>
+            <option value="diversity">Diversify Portfolio</option>
+        </select>
+
+        <button onclick="portfolioRecommendation()">Get Recommendation</button>
+
+        <p id="portfolioResult">Your recommendation will appear here.</p>
+    </div>
+</div>
+<div class="container">
+    <div class="section">
+        <h2>Project Conclusion</h2>
+        <p>
+            This Pharmaceutical Product Portfolio Dashboard provides
+            an overview of pharmaceutical products, therapeutic areas,
+            product lifecycle stages and business strategies.
+        </p>
+        <p>
+            The interactive tools demonstrate how product information
+            can support portfolio analysis and management decision-making.
+        </p>
+        <p><strong>Note:</strong> All figures and recommendations are illustrative
+        and intended for educational purposes only.</p>
+    </div>
+</div>
+<footer>
+    Pharmaceutical Product Portfolio Project<br>
+    Educational Demonstration | Illustrative Data
+</footer>
+<script>
+function filterProducts() {
+    const category = document.getElementById("productCategory").value;
+    const result = document.getElementById("filterResult");
+
+    const products = {
+        all: "Showing all product categories.",
+        tablets: "Showing sample tablet products.",
+        capsules: "Showing sample capsule products.",
+        syrups: "Showing sample syrup products.",
+        injections: "Showing sample injection products."
+    };
+
+    result.textContent = products[category];
+}
+</script>
+<script>
+function searchProduct() {
+    const product = document.getElementById("productSearch").value.trim();
+    const result = document.getElementById("searchResult");
+
+    if (product === "") {
+        result.textContent = "Please enter a product name.";
+    } else {
+        result.textContent = "Search completed for: " + product;
+    }
+}
+</script>
+<script>
+function showStrategy() {
+    const strategy = document.getElementById("productStrategy").value;
+    const result = document.getElementById("strategyResult");
+
+    const recommendations = {
+        innovation: "Invest in research and develop innovative pharmaceutical products.",
+        market: "Explore new geographical markets and customer segments.",
+        quality: "Improve product quality and strengthen quality assurance.",
+        cost: "Improve operational efficiency and control production costs."
+    };
+
+    if (strategy === "") {
+        result.textContent = "Please select a strategy.";
+    } else {
+        result.textContent = recommendations[strategy];
+    }
+}
+</script>
+<script>
+function showLifecycle() {
+    const stage = document.getElementById("lifecycleStage").value;
+    const result = document.getElementById("lifecycleResult");
+
+    const stages = {
+        introduction: "Introduction: Focus on product launch, awareness and market entry.",
+        growth: "Growth: Focus on increasing demand and expanding market reach.",
+        maturity: "Maturity: Focus on maintaining market share and managing competition.",
+        decline: "Decline: Review product demand and consider suitable portfolio decisions."
+    };
+
+    if (stage === "") {
+        result.textContent = "Please select a lifecycle stage.";
+    } else {
+        result.textContent = stages[stage];
+    }
+}
+</script>
+<script>
+function portfolioRecommendation() {
+    const priority = document.getElementById("businessPriority").value;
+    const result = document.getElementById("portfolioResult");
+
+    const recommendations = {
+        growth: "Focus on products with strong market demand and growth potential.",
+        quality: "Strengthen quality control and follow GMP requirements.",
+        research: "Invest in research and development for future products.",
+        diversity: "Expand into different therapeutic areas and product categories."
+    };
+
+    if (priority === "") {
+        result.textContent = "Please select a business priority.";
+    } else {
+        result.textContent = recommendations[priority];
+    }
+}
+</script>
+</body>
+</html>
